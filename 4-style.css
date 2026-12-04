@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; }
+main { max-width: 800px; margin: 30px auto; background: #fff; padding: 20px; border-radius: 8px; }
+form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+input, select, button { padding: 8px; font-size: 14px; }
+button { background: #2b6cb0; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+td form { margin: 0; }
+.error { color: #b00020; }
